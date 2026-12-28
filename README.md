@@ -243,3 +243,5 @@ After generating the HTML report, open `htmlcov/index.html` in a browser. The ex
 ## Continuous Integration
 
 The workflow at `.github/workflows/tests.yml` runs the isolated pytest suites on pushes and pull requests. It also runs the code-coverage checks for the `access` and `shipping` modules.
+
+NOTE: I forgot to upload regularly and I have to research and ask around to recreate most of them. Therefore, I determine these uploads as backup general and only check when I didn't upload directly at teacher asked places in the Line group. Thank you and have a nice day and also sorry for your inconvenient.
