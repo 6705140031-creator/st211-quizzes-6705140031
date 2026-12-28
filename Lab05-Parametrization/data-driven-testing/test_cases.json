@@ -1,0 +1,5 @@
+[
+  {"username": "min", "password": "goodpass", "expected": true},
+  {"username": "", "password": "goodpass", "expected": false},
+  {"username": "kha", "password": "short", "expected": false}
+]

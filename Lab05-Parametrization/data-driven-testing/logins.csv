@@ -1,0 +1,5 @@
+username,password,valid
+min,securepass,True
+student,short,False
+,missingname,False
+kha,anotherpass,True
